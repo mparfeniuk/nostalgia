@@ -21,7 +21,7 @@ export function FullscreenStreetView({ place }: FullscreenStreetViewProps) {
   useEffect(() => {
     if (!panoramaRef.current) return;
 
-    if (process.env.NODE_ENV === "development") {
+    if (import.meta.env.MODE === "development") {
       logDebugInfo();
       const apiKeyCheck = checkApiKeyInUrl();
       console.log("API Key in URL:", apiKeyCheck);
@@ -85,7 +85,7 @@ export function FullscreenStreetView({ place }: FullscreenStreetViewProps) {
             if (status === google.maps.StreetViewStatus.OK && data?.location?.pano) {
               searchCompleted = true;
               setIsSearchingFallback(false);
-              onSuccess(data.location.pano, data.location.latLng);
+              onSuccess(data.location.pano, data.location.latLng || undefined);
             } else {
               currentRadiusIndex++;
               tryNextRadius();
@@ -99,24 +99,27 @@ export function FullscreenStreetView({ place }: FullscreenStreetViewProps) {
 
     const setPanoramaById = (panoId: string, onFailure: () => void) => {
       const pov = place.pov ?? { heading: 0, pitch: 0 };
-      streetViewServiceRef.current!.getPanoramaById(panoId, (data, status) => {
-        if (status === google.maps.StreetViewStatus.OK && data?.location?.pano && panoramaInstanceRef.current) {
-          panoramaInstanceRef.current.setPano(data.location.pano);
-          panoramaInstanceRef.current.setPov(pov);
-          panoramaInstanceRef.current.setVisible(true);
-          setError(null);
-          setErrorType(null);
-        } else {
-          onFailure();
+      streetViewServiceRef.current!.getPanorama(
+        { pano: panoId },
+        (data: google.maps.StreetViewPanoramaData | null, status: google.maps.StreetViewStatus) => {
+          if (status === google.maps.StreetViewStatus.OK && data?.location?.pano && panoramaInstanceRef.current) {
+            panoramaInstanceRef.current.setPano(data.location.pano);
+            panoramaInstanceRef.current.setPov(pov);
+            panoramaInstanceRef.current.setVisible(true);
+            setError(null);
+            setErrorType(null);
+          } else {
+            onFailure();
+          }
         }
-      });
+      );
     };
 
     const setPanoramaByLocation = (lat: number, lng: number) => {
       const pov = place.pov ?? { heading: 0, pitch: 0 };
       streetViewServiceRef.current!.getPanorama(
         { location: { lat, lng }, radius: 50 },
-        (data, status) => {
+        (data: google.maps.StreetViewPanoramaData | null, status: google.maps.StreetViewStatus) => {
           if (status === google.maps.StreetViewStatus.OK && data?.location?.pano && panoramaInstanceRef.current) {
             panoramaInstanceRef.current.setPano(data.location.pano);
             panoramaInstanceRef.current.setPov(pov);
@@ -155,10 +158,10 @@ export function FullscreenStreetView({ place }: FullscreenStreetViewProps) {
 
       if (!panoramaInstanceRef.current) {
         try {
-        const pov = place.pov ?? { heading: 0, pitch: 0 };
+          const pov = place.pov ?? { heading: 0, pitch: 0 };
           panoramaInstanceRef.current = new google.maps.StreetViewPanorama(panoramaRef.current, {
             position: { lat: place.lat, lng: place.lng },
-          pov,
+            pov,
             zoom: 1,
             visible: true,
           });

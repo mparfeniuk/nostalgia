@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Language, getLanguage, setLanguage } from "../i18n";
+import { Language, setLanguage } from "../i18n";
 
 interface LanguageSwitcherProps {
   currentLanguage: Language;
