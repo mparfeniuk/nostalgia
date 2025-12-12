@@ -1,0 +1,105 @@
+[
+  {
+    "id": "birth_hospital",
+    "name_ua": "Пологовий де я народився",
+    "name_en": "Maternity hospital where I was born",
+    "lat": 50.2823176,
+    "lng": 28.6098804,
+    "photo_sphere_url": "https://www.google.com/maps/place/%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%B9+%D0%BF%D0%B5%D1%80%D0%B8%D0%BD%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9+%D1%86%D0%B5%D0%BD%D1%82%D1%80/@50.2823176,28.6098804,3a,79y,106.87h,93.29t/data=!3m7!1e1!3m5!1sX2c3sGw3_XcW_Xtb6XxOsw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3.292561125971929%26panoid%3DX2c3sGw3_XcW_Xtb6XxOsw%26yaw%3D106.86828918152308!7i13312!8i6656!4m10!1m2!2m1!1z0L_QvtC70L7Qs9C-0LLQuNC5INCx0YPQtNC40L3QvtC6INCW0LjRgtC-0LzQuNGA!3m6!1s0x472c65391b1d5c7f:0x7872d45bf8d92a71!8m2!3d50.2821355!4d28.6102515!15sCjDQv9C-0LvQvtCz0L7QstC40Lkg0LHRg9C00LjQvdC-0Log0JbQuNGC0L7QvNC40YBaMiIw0L_QvtC70L7Qs9C-0LLQuNC5INCx0YPQtNC40L3QvtC6INC20LjRgtC-0LzQuNGAkgEIaG9zcGl0YWyaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUkdOM05wTjJ4blJSQULgAQD6AQQIKBBC!16s%2Fg%2F1ty730kd?entry=ttu",
+    "pano_id": "X2c3sGw3_XcW_Xtb6XxOsw",
+    "pov": { "heading": 103.54, "pitch": 0 },
+    "tooltip": "Житомир"
+  },
+  {
+    "id": "birth_place",
+    "name_ua": "Місце де зростав і жив",
+    "name_en": "Place I grew up and lived",
+    "lat": 50.2481252,
+    "lng": 28.6485816,
+    "photo_sphere_url": "https://www.google.com/maps/@50.2481252,28.6485816,3a,75y,42.59h,87.49t/data=!3m7!1e1!3m5!1sEqPn9LVuTXNPQ-4Xr7amHA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D2.509620087415783%26panoid%3DEqPn9LVuTXNPQ-4Xr7amHA%26yaw%3D42.58877711415411!7i13312!8i6656",
+    "pano_id": "EqPn9LVuTXNPQ-4Xr7amHA",
+    "pov": { "heading": 40, "pitch": 0 },
+    "tooltip": "Жовтенький будинок. Це моя база і точка відліку"
+  },
+  {
+    "id": "school",
+    "name_ua": "Школа в яку ходив",
+    "name_en": "School I attended",
+    "lat": 50.245091,
+    "lng": 28.6473069,
+    "photo_sphere_url": "https://www.google.com/maps/@50.245091,28.6473069,3a,75y,1.11h,90.8t/data=!3m7!1e1!3m5!1ss7j3eSiQennCg7ed630XBA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-0.7956677581861271%26panoid%3Ds7j3eSiQennCg7ed630XBA%26yaw%3D1.1142826646964181!7i13312!8i6656",
+    "pano_id": "s7j3eSiQennCg7ed630XBA",
+    "pov": { "heading": 350, "pitch": 0 }
+  },
+  {
+    "id": "quarry",
+    "name_ua": "Кар'єр на якому купались",
+    "name_en": "Quarry where we swam",
+    "lat": 50.2947062,
+    "lng": 28.6418617,
+    "photo_sphere_url": "https://www.google.com/maps/@50.2947062,28.6418617,3a,75y,150.15h,82.33t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgICMwKHv3QE!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAPRy3c9ZQM3Y9tLak9ciGqaVCLIhGEk0vSGwPas2lokTx7eSfLdjMYOjGU4oT3RGrcQrggbwUUiH_MsBV2WNgtKkOeS93BCkdESxVtttpJGiv1M16p98SOOxWov25I6QcgvU6ZbiCjTYcg%3Dw900-h600-k-no-pi7.667099332243495-ya323.3605767058413-ro0-fo100!7i12000!8i6000",
+    "pano_id": "CIHM0ogKEICAgICMwKHv3QE",
+    "pov": { "heading": 160, "pitch": 0 }
+  },
+  {
+    "id": "university",
+    "name_ua": "Тут вчився в універі",
+    "name_en": "Here I studied at university",
+    "lat": 50.2480682,
+    "lng": 28.6731122,
+    "photo_sphere_url": "https://www.google.com/maps/place/%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%9F%D1%83%D1%88%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B0,+%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80,+%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,+%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0,+10000/@50.2480682,28.6731122,3a,75y,26.02h,87.07t/data=!3m10!1e1!3m8!1shzA96y_KHGp1whIp33Lq8w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D2.928039899326791%26panoid%3DhzA96y_KHGp1whIp33Lq8w%26yaw%3D26.016684134735392!7i13312!8i6656!9m2!1b1!2i37!4m7!3m6!1s0x472c649ad9dcb5bf:0xa5806f1b257e9e46!8m2!3d50.2496833!4d28.6685108!10e5!16s%2Fg%2F11bbqrc9dt?entry=ttu",
+    "pano_id": "hzA96y_KHGp1whIp33Lq8w",
+    "pov": { "heading": 26.02, "pitch": 0 }
+  },
+  {
+    "id": "kyiv_apartment",
+    "name_ua": "Тут жили на квартирі в Києві",
+    "name_en": "Apartment we lived in Kyiv",
+    "lat": 50.433723,
+    "lng": 30.4490443,
+    "photo_sphere_url": "https://www.google.com/maps/place/%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%A3%D1%88%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE,+%D0%9A%D0%B8%D1%97%D0%B2,+%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0,+02000/@50.433723,30.4490443,3a,75y,267.48h,95.55t/data=!3m7!1e1!3m5!1seM1pFby1skTFyHdkb3JtXQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5.552011185701389%26panoid%3DeM1pFby1skTFyHdkb3JtXQ%26yaw%3D267.4834292327525!7i13312!8i6656!4m6!3m5!1s0x40d4ceaf454674c5:0xd972f9e778bcbf91!8m2!3d50.4294576!4d30.445952!16s%2Fg%2F121zpm4l?entry=ttu",
+    "pano_id": "eM1pFby1skTFyHdkb3JtXQ",
+    "pov": { "heading": 267.48, "pitch": 0 }
+  },
+  {
+    "id": "irpin_apartment",
+    "name_ua": "А ось тут придбали квартиру в Ірпені",
+    "name_en": "Here we bought an apartment in Irpin",
+    "lat": 50.5112688,
+    "lng": 30.2215794,
+    "photo_sphere_url": "https://www.google.com/maps/place/%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%9E%D0%BB%D0%B5%D0%BD%D0%B8+%D0%A2%D0%B5%D0%BB%D1%96%D0%B3%D0%B8,+6%D0%B5,+%D0%86%D1%80%D0%BF%D1%96%D0%BD%D1%8C,+%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,+%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0,+08200/@50.5112688,30.2215794,3a,75y,31.36h,78.44t/data=!3m7!1e1!3m5!1sYc_9g6JvVppLJUAwNsX5Hg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D11.558773516069678%26panoid%3DYc_9g6JvVppLJUAwNsX5Hg%26yaw%3D31.363192652987234!7i13312!8i6656!4m6!3m5!1s0x472b3368d1c30b99:0x4a27bf0f1e872973!8m2!3d50.5120398!4d30.2223013!16s%2Fg%2F11wwgjy5cd?entry=ttu",
+    "pano_id": "Yc_9g6JvVppLJUAwNsX5Hg",
+    "pov": { "heading": 31.36, "pitch": 0 },
+    "tooltip": "Коричневий будинок"
+  },
+  {
+    "id": "kyiv_office_2",
+    "name_ua": "Тут був офіс моєї другої роботи в Києві",
+    "name_en": "Here was the office of my second job in Kyiv",
+    "lat": 50.445694,
+    "lng": 30.5158163,
+    "photo_sphere_url": "https://www.google.com/maps/place/%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%B0+%D0%A5%D0%BC%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE,+%D0%9A%D0%B8%D1%97%D0%B2,+%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0,+02000/@50.445694,30.5158163,3a,75y,347.33h,106.1t/data=!3m7!1e1!3m5!1sSywPyxI_DBh-D-ZYvRkNSw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-16.098279115560487%26panoid%3DSywPyxI_DBh-D-ZYvRkNSw%26yaw%3D347.3313068980284!7i13312!8i6656!4m6!3m5!1s0x40d4ce587e7a5d2b:0xcc4a752a5b3fff89!8m2!3d50.4465095!4d30.510173!16s%2Fg%2F121kkchh?entry=ttu",
+    "pano_id": "SywPyxI_DBh-D-ZYvRkNSw",
+    "pov": { "heading": 347.33, "pitch": 30 }
+  },
+  {
+    "id": "office_3",
+    "name_ua": "Офіс третьої роботи",
+    "name_en": "Office of third job",
+    "lat": 50.4552764,
+    "lng": 30.486147,
+    "photo_sphere_url": "https://www.google.com/maps/@50.4552764,30.486147,3a,75y,342.08h,102.32t/data=!3m10!1e1!3m8!1s9srFoNPlvWmOYnZkrKONVw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-12.323340205575562%26panoid%3D9srFoNPlvWmOYnZkrKONVw%26yaw%3D342.07935825647314!7i13312!8i6656!9m2!1b1!2i16?entry=ttu",
+    "pano_id": "9srFoNPlvWmOYnZkrKONVw",
+    "pov": { "heading": 342.08, "pitch": 0 }
+  },
+  {
+    "id": "full_scale_meeting",
+    "name_ua": "Тут ми зустріли повномаштабку",
+    "name_en": "Here we met the full-scale invasion",
+    "lat": 49.7925182,
+    "lng": 30.1204222,
+    "photo_sphere_url": "https://www.google.com/maps/place/%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0+%E2%84%96+18/@49.7925182,30.1204222,3a,75y,222.76h,89.67t/data=!3m7!1e1!3m5!1sNmeOZ45Y4QLWhNKoF1qwlA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0.33083231122398615%26panoid%3DNmeOZ45Y4QLWhNKoF1qwlA%26yaw%3D222.76480469358097!7i13312!8i6656!4m6!3m5!1s0x40d3421c5e4ffae9:0x1f712c03953a33ef!8m2!3d49.7925788!4d30.120916!16s%2Fg%2F1hfckj8r1?entry=ttu",
+    "pano_id": "NmeOZ45Y4QLWhNKoF1qwlA",
+    "pov": { "heading": 222.76, "pitch": 0 }
+  }
+]
